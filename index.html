@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="NANDANS' — An exclusive collection of luxury automobiles and hypercars.">
+
+  <title>NANDANS' | Exclusive Automotive Collection</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a href="#" class="logo">NANDANS<span>'</span></a>
+
+    <nav class="nav-links">
+      <a href="#home">HOME</a>
+      <a href="#collection">COLLECTION</a>
+      <a href="#about">ABOUT</a>
+    </nav>
+
+    <button class="cart-button" id="cart-toggle" type="button">
+      COLLECTION BAG
+      <span id="cart-count">0</span>
+    </button>
+  </header>
+
+
+  <!-- HERO SECTION -->
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="hero-tag">THE ART OF AUTOMOTIVE EXCELLENCE</p>
+
+        <h1>
+          BEYOND<br>
+          <span>ORDINARY.</span>
+        </h1>
+
+        <p class="hero-description">
+          An exclusive collection of extraordinary automobiles.
+          Engineered for those who refuse to blend in.
+        </p>
+
+        <a href="#collection" class="hero-button">
+          EXPLORE THE COLLECTION <span>↗</span>
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>EST. FOR THE EXTRAORDINARY</span>
+        <span>01 / EXCLUSIVE COLLECTION</span>
+      </div>
+    </section>
+
+
+    <!-- COLLECTION SECTION -->
+    <section class="collection section-padding" id="collection">
+
+      <div class="section-heading">
+        <div>
+          <p class="section-tag">CURATED AUTOMOTIVE EXCELLENCE</p>
+          <h2>THE <span>COLLECTION.</span></h2>
+        </div>
+
+        <p class="collection-description">
+          Machines that command attention.
+          Icons that define generations.
+        </p>
+      </div>
+
+
+      <!-- SEARCH AND FILTERS -->
+      <div class="catalogue-controls">
+
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Search your dream machine..."
+          aria-label="Search automobiles"
+        >
+
+        <select id="brand-filter" aria-label="Filter by brand">
+          <option value="all">ALL MANUFACTURERS</option>
+        </select>
+
+        <select id="sort-filter" aria-label="Sort automobiles">
+          <option value="featured">FEATURED</option>
+          <option value="low-high">PRICE: LOW TO HIGH</option>
+          <option value="high-low">PRICE: HIGH TO LOW</option>
+        </select>
+
+      </div>
+
+
+      <!-- DYNAMIC PRODUCT GRID -->
+      <div class="product-grid" id="product-grid">
+        <!-- JavaScript will render automobile cards here -->
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section section-padding" id="about">
+      <p class="section-tag">OUR PHILOSOPHY</p>
+
+      <h2>
+        NOT JUST CARS.<br>
+        <span>STATEMENTS.</span>
+      </h2>
+
+      <p>
+        NANDANS' brings together the world's most extraordinary
+        automotive creations. From bespoke luxury to extreme
+        performance, discover machines built to be remembered.
+      </p>
+    </section>
+
+  </main>
+
+
+  <!-- SHOPPING CART -->
+  <aside class="cart-panel" id="cart-panel" aria-label="Shopping cart">
+
+    <div class="cart-header">
+      <div>
+        <p class="section-tag">YOUR SELECTION</p>
+        <h2>COLLECTION BAG</h2>
+      </div>
+
+      <button id="close-cart" class="close-button" type="button"
+              aria-label="Close cart">×</button>
+    </div>
+
+    <div id="cart-items" class="cart-items">
+      <p class="empty-cart">Your collection is currently empty.</p>
+    </div>
+
+    <div class="cart-summary">
+      <div>
+        <span>SUBTOTAL</span>
+        <strong id="subtotal">₹0</strong>
+      </div>
+
+      <div>
+        <span>DELIVERY</span>
+        <strong id="delivery">₹0</strong>
+      </div>
+
+      <div class="grand-total">
+        <span>GRAND TOTAL</span>
+        <strong id="grand-total">₹0</strong>
+      </div>
+
+      <button id="checkout-button" class="checkout-button" type="button">
+        PROCEED TO ENQUIRY ↗
+      </button>
+
+      <p class="cart-note">
+        Demonstration checkout. No real payment is collected.
+      </p>
+    </div>
+
+  </aside>
+
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+
+
+  <!-- CHECKOUT DIALOG -->
+  <dialog id="checkout-dialog">
+
+    <div class="dialog-content">
+
+      <button id="close-dialog" class="close-button" type="button"
+              aria-label="Close checkout">×</button>
+
+      <p class="section-tag">PRIVATE AUTOMOTIVE ENQUIRY</p>
+
+      <h2>YOUR <span>SELECTION.</span></h2>
+
+      <div id="checkout-summary"></div>
+
+      <p class="demo-notice">
+        This is an educational demonstration.
+        No actual vehicle purchase or payment will take place.
+      </p>
+
+      <button id="confirm-order" class="checkout-button" type="button">
+        CONFIRM DEMO ENQUIRY
+      </button>
+
+    </div>
+
+  </dialog>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#" class="logo">NANDANS<span>'</span></a>
+
+    <p>ENGINEERED FOR THE EXTRAORDINARY.</p>
+
+    <span>© 2026 NANDANS'. ALL RIGHTS RESERVED.</span>
+  </footer>
+
+</body>
+</html>
